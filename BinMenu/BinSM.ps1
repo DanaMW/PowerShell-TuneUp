@@ -23,7 +23,7 @@ Register-EngineEvent -SourceIdentifier PowerShell.Exiting -Action {
     $TrayIcon.Dispose()
 } | Out-Null
 #
-$FileVersion = "3.0.47"
+$FileVersion = "3.0.48"
 $FileDate = "11/23/2026"
 #
 $host.ui.RawUI.WindowTitle = ("BinMenu Settings Manager " + $FileVersion)
@@ -319,7 +319,10 @@ while (1) {
         $Config | ConvertTo-Json | Set-Content $ConfigFile
         [bool]$MenuAdds = ($Config.Setup.MenuAdds)
         if ($MenuAdds -eq 1) {
-            $AWinHeight = 46
+            $AWinHeight = 50
+            $AWinWidth = 100
+            $ABuffWidth = $AWinWidth
+            $ABuffHeight = $AWinHeight
             if (($PosTest)) { Put-WinPosition.ps1 -WinName $host.ui.RawUI.WindowTitle -WinX $WinSMX -WinY $WinSMY -Width 550 -Height 800 | Out-Null }
         }
         $pop = ""

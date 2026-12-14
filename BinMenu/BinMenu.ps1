@@ -16,8 +16,8 @@
         Still under development.
 
 #>
-$FileVersion = "3.0.46"
-$FileDate = "11-23-2026"
+$FileVersion = "3.0.47"
+$FileDate = "12-06-2026"
 $host.ui.RawUI.WindowTitle = "My BinMenu $FileVersion on $env:USERDOMAIN"
 function MyConfig {
     $MyConfig = (Split-Path -Parent $PSCommandPath) + "\" + (Split-Path -Leaf $PSCommandPath)
@@ -207,7 +207,7 @@ function Draw-Window {
     }
     [int]$l = 3
     $d = @("A", "B", "C", "D", "E", "F", "G", "Z", "Q")
-    $f = @("Run any program", "Reload BinMenu (R also)", "Run BinMenu INI Maker", "Pick an OS console", "Script Window", "Run VS Code", "Run a PS1 script", "Run Settings Manager", "Quit BinMenu")
+    $f = @("Run any program", "Reload BinMenu (R also)", "Run BinMenu INI Maker", "Pick an OS console", "Script Window", "Run VS Code", "The BinMenu QuickMenu", "Run Settings Manager", "Quit BinMenu")
     [int]$w = $Col[0]
     [int]$c = 0
     while ($c -le 8) {
